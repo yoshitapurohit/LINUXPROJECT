@@ -21,7 +21,7 @@ separator() {
 
 separator
 echo "     OPEN SOURCE MANIFESTO GENERATOR                      "
-echo "     Author: JALAJ SRIVASTAVA | Project: Python Audit          "
+echo "     Author: YOSHITA PUROHIT | Project: Python Audit          "
 separator
 echo ""
 echo "  Answer three questions to generate your personal"
@@ -71,7 +71,7 @@ OUTPUT="manifesto_${AUTHOR}.txt"   # Dynamic filename based on username
 cat > "$OUTPUT" << EOF
 ============================================================
         OPEN SOURCE MANIFESTO
-        by JALAJ SRIVASTAVA (${AUTHOR})
+        by YOSHITA PUROHIT (${AUTHOR})
         Generated on: ${DATE} at ${TIME}
 ============================================================
 
@@ -104,7 +104,7 @@ Open source is not charity. It is the recognition that
 software, like knowledge itself, becomes more valuable when
 it is shared, not when it is hoarded.
 
-                                        — JALAJ SRIVASTAVA
+                                        — YOSHITA PUROHIT
                                           ${DATE}
 
 ============================================================
